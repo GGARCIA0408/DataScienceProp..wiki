@@ -2,7 +2,7 @@ Human Life and Its Detriments
 
 Team: Gabriel Garcia
 
-Repo Address:
+Repo Address:https://github.com/GGARCIA0408/DataScienceProp..git
 
 Description: Life on Earth is affected by many factors that are either out in the open or something we cant quite see. The goal of this project is to highlight key factors that steer the courses of our lives. Whether it's something obvious, like diseases, or something a little less known, like how where you live can affect your health. This project plans to highlight possible elements in your day-to-day life that can harm your health and help you understand how you can avoid such issues and live your life to the fullest 
 
